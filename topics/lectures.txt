@@ -1,0 +1,259 @@
+---
+src: topics/Math 24 slides 1.md
+---
+
+---
+src: topics/Math 24 slides 2.md
+---
+
+---
+src: topics/Math 24 slides 2 old.md
+---
+
+---
+src: topics/Math 24 slides 3 2.md
+---
+
+---
+src: topics/Math 24 slides 3 F25.md
+---
+
+---
+src: topics/Math 24 slides 3.md
+---
+
+---
+src: topics/Math 24 slides 3b.md
+---
+
+---
+src: topics/Math 24 slides 4 (modeling).md
+---
+
+---
+src: topics/Math 24 slides 4b.md
+---
+
+---
+src: topics/Math 24 slides 5 (modeling).md
+---
+
+---
+src: topics/Math 24 slides 5b.md
+---
+
+---
+src: topics/Math 24 slides 6.md 
+---
+
+---
+src: topics/Math 24 slides 7 F25.md
+---
+
+---
+src: topics/Math 24 slides 7.md
+---
+
+---
+src: topics/Math 24 slides 8 F25.md
+---
+
+---
+src: topics/Math 24 slides 8 old.md
+---
+
+---
+src: topics/Math 24 slides 8a F25.md
+---
+
+---
+src: topics/Math 24 slides 8a.md
+---
+
+---
+src: topics/Math 24 slides 8b.md
+---
+
+---
+src: topics/Math 24 slides 8m F25.md
+---
+
+---
+src: topics/Math 24 slides 9 old.md
+---
+
+---
+src: topics/Math 24 slides 9 sidebar.md
+---
+
+---
+src: topics/Math 24 slides 9.md
+---
+
+---
+src: topics/Math24 slides linalg.md
+---
+
+---
+src: topics/Math 24 slides 10 F25.md
+---
+
+---
+src: topics/Math 24 slides 10 old.md
+---
+
+---
+src: topics/Math 24 slides 10.md
+---
+
+---
+src: topics/Math 24 slides 10b.md
+---
+
+---
+src: topics/Math 24 slides 11 F25.md
+---
+
+---
+src: topics/Math 24 slides 11 new.md
+---
+
+---
+src: topics/Math 24 slides 11.md
+---
+
+---
+src: topics/Math 24 slides 12.md
+---
+
+---
+src: topics/Math 24 slides 13.md
+---
+
+---
+src: topics/Math 24 slides 14 and on use later.md
+---
+
+---
+src: topics/Math 24 slides 14 F25.md
+---
+
+---
+src: topics/Math 24 slides 14.md
+---
+
+---
+src: topics/Math 24 slides 15 add on F25.md
+---
+
+---
+src: topics/Math 24 slides 15 F25.md
+---
+
+---
+src: topics/Math 24 slides 15 new.md
+---
+
+---
+src: topics/Math 24 slides 15.md
+---
+
+---
+src: topics/Math 24 slides 16 F25.md
+---
+
+---
+src: topics/Math 24 slides 16.md
+---
+
+---
+src: topics/Math 24 slides 17 F25.md
+---
+
+---
+src: topics/Math 24 slides 17.md
+---
+
+---
+src: topics/Math 24 slides 18 F25.md
+---
+
+---
+src: topics/Math 24 slides 18.md
+---
+
+---
+src: topics/Math 24 slides 19 F25.md
+---
+
+---
+src: topics/Math 24 slides 19.md
+---
+
+---
+src: topics/Math 24 slides 19B F25.md
+---
+
+---
+src: topics/Math 24 slides 20.md
+---
+
+---
+src: topics/Math 24 slides 21 F25.md
+---
+
+---
+src: topics/Math 24 slides 21.md
+---
+
+---
+src: topics/Math 24 slides 22 F25.md
+---
+
+---
+src: topics/Math 24 slides 22.md
+---
+
+---
+src: topics/Math 24 slides 23.md
+---
+
+---
+src: topics/Math 24 slides 24 F25.md
+---
+
+---
+src: topics/Math 24 slides 24.md
+---
+
+---
+src: topics/Math 24 slides 25 F25.md
+---
+
+---
+src: topics/Math 24 slides 25 F25A.md
+---
+
+---
+src: topics/Math 24 slides 25.md
+---
+
+---
+src: topics/Math 24 slides 26 F25.md
+---
+
+---
+src: topics/Math 24 slides 27 F25.md
+---
+
+---
+src: topics/Math 24 F24 final review.md
+---
+
+---
+src: topics/Math 24 slides long.md
+---
+
+---
+src: test_magic_move.md
+---

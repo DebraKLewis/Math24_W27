@@ -1,0 +1,371 @@
+### Linear ODEs
+
+Linear equations are constructed by first rescaling and then summing the unknowns, and then setting that sum equal to something known.
+
+If an ODE is a *linear* equation with respect to the dependent variable and its derivatives (our unknowns), we call it a *linear ODE*.
+
+A first order linear ODE with dependent variable $x$ and independent variable $t$ can be put in the form
+$$
+a_1(t) x'(t) + a_0(t) x(t) = b(t) %\qquad \qquad \qquad {\rm concise\ form:} \quad  a_1 x' + a_0 x = b
+$$
+for some (possibly constant) functions $a_0$, $a_1$, and $b$. 
+
+$a_0$, $a_1$, and $b$ are given. We're trying to find functions $x$ that satisfy the equation.
+
+If the right hand side $b$ is identically zero, the linear ODE is called *homogeneous*. 
+
+If $b(t) \neq 0$ for some value(s) $t$ in the domain of $b$, the linear ODE is *nonhomogeneous*. 
+
+---
+
+### Rearranging ODEs
+
+We can regroup the terms in the ODE
+$$x' = 7 \, x$$
+to obtain
+$$
+x' - 7 \, x  = 0,
+$$
+so this is linear first order ODE.
+Since $a_1 = 1$, $a_0 = - 7$, and $b = 0$  are all constants, the ODE is autonomous.
+Since $b = 0$, the ODE is homogeneous.
+
+We could also write this ODE in the form
+$$- x' + 7 \, x  = 0,$$
+with $a_1 = -1$, $a_0 = 7$, and $b = 0$. 
+
+A function $x$ will satisfy all three of these DEs if (and only if) it satisfies any one of them. 
+
+---
+
+*Why move the terms involving the dependent variable and its derivatives to the left hand side of the equation?*
+
+Because the techniques for solving linear ODEs are modeled on those for solving linear algebraic equations of the form
+$$
+A \xv = \bv. 
+$$
+&nbsp;
+Recall that matrix-vector multiplication is linear:
+$$
+A (\xv + \yv) = A \xv + A \yv 
+\sands
+A (s \, \xv ) = s \, A \xv,
+$$
+where $\xv$ and $\yv$ are vectors and $s$ is a scalar.
+&nbsp;
+
+Differentiation is linear, too!
+$$
+\ddt {} (x(t) + y(t)) = \ddt x(t) + \ddt y(t)
+\sands
+\ddt {} (s\, x(t)) = s \, \ddt x(t),
+$$
+where $x$ and $y$ are differentiable functions and $s$ is a constant. 
+
+---
+
+### Examples (some linear, some nonlinear)
+
+Autonomous and nonlinear: $x' = 5 \, x (1 - 2 \, x)$
+
+Nonautonomous, linear, and homogeneous: $x' = e^{3 \, t} \, x$ 
+
+Nonautonomous, linear, and nonhomogeneous: $x' = 3 \, t^2 \, x + \sqrt{t}$ 
+
+Nonautonomous and nonlinear: $x' = 2 \, x^2 -  2 \, t$
+
+Autonomous and nonlinear: $x' = 5 \, x (1 - 2 \, x)$
+
+Nonautonomous, linear, and homogeneous: $x' = e^{3 \, t} \, x$ 
+
+Nonautonomous, linear, and nonhomogeneous: $x' = 3 \, t^2 \, x + \sqrt{t}$ 
+
+Nonautonomous and nonlinear: $x' = 2 \, x^2 -  2 \, t$
+
+***Reminder:*** The linearity or nonlinearity of a DE is determined by the dependent variable, ***not*** the independent variable.
+
+---
+
+A $k$-th order linear ODE can be put in the form
+$$
+a_k(t) x^{(k)} + a_{(k - 1)}(t) x^{(k - 1)} + \cdots + a_1(t) x' + a_0(t) x
+ = b(t).
+$$
+for some (possibly constant) functions $a_0, a_1, \ldots, a_k$, and $b$. 
+&nbsp;
+
+If $a_k$ never equals zero, we often rescale all of the coefficients and $b$ to obatain 
+$$
+ x^{(k)} + \frac {a_{k - 1}}{a_k}(t) x^{(k - 1)} + \cdots + \frac {a_1}{a_k}(t) x' + \frac{a_0}{a_k}(t) x 
+ = \frac {b}{a_k}(t).
+$$
+
+It gets tricky if $a_k$ equals zero for some value(s) in its domain.  
+&nbsp;
+
+***Protip:*** The combination of linearity with the identities
+$$c + 0 = c \qquad \qquad \text{and} \qquad \qquad c \times 0 = 0$$
+for any number $c$ will be extremely useful.
+
+---
+
+## Separable ODEs
+
+A 1D ODE is *separable* if it can be put in the form
+$$
+x' = f(t, x) = g(t) h(x)
+$$
+for some functions $g, h: \R \to \R$.
+
+We "separate" the terms depending on the independent variable from those depending on the dependent variable. 
+
+We can then find *implicit solutions* of separable ODEs by finding and equating two anti-derivatives. 
+
+***Heads up!***   In many situations it's more useful to directly interpret the (now algebraic) equation relating the independent and dependent variables.  
+Explicitly solving for the dependent variable often results in a horrible mess.
+
+---
+
+## The "don't ask why it works, just do it!" version
+
+Without stopping to think about whether it makes sense, multiply both sides of the ODE
+$$
+\frac {dx}{dt}  = g(t) h(x)
+$$
+by $dt$, and divide both side by $h(x)$, to obtain
+$$
+\frac {dx}{h(x)} = g(t) dt.
+$$
+Now integrate both sides, adding a constant of integration of one of the integrals:
+$$
+\int \frac {dx}{h(x)} = \int g(t) dt + c.
+$$
+
+If we stop here, we have an implicit solution of the ODE.
+
+---
+
+## Meta-example: 1D autonomous ODEs
+
+An autonomous ODE $\ x' = f(x)$ is also separable. We can set $g \equiv 1$, the constant function identically equal to 1, and $h = f$.
+
+The traditional indefinite integral notation means "an antiderivative of", regarding the antiderivative as a function of the variable of integration.
+
+We can choose
+$$
+\int_0^t 1 \, du = t
+$$
+as our preferred anti-derivative of $g \equiv 1$.
+
+If $m: \R \to \R$ is an anti-derivative of $\frac 1 f$, then the implicit solution is
+$$
+m(x) = \int \frac {dx}{f(x)} = t + c.
+$$
+
+---
+
+### Sub-example: exponential growth
+
+For this autonomous (and hence separable) ODE, $\ h(x) = f(x) = r \, x\ {}$ for some positive constant $r$.
+
+One anti-derivative of $\ \frac 1 {f(x)} = \frac 1 {r \, x}\ {}$ is
+$$
+m(x) = \frac {\ln(|x|)} r.
+$$
+This choice of anti-derivative gives the implicit solution
+$$
+\frac {\ln(|x|)} r = m(x) = t + c
+$$
+for some arbitrary constant $c$.
+
+---
+
+In this case, we can solve for $x$. We first multiply both sides by $r$, then exponentiate:
+$$
+|x| = e^{\ln(|x|)} = e^{r (t + c)} = e^{r \, t}e^c.
+$$
+Now comes the tricky bit: We have an absolute value on the left, and an arbitrary strictly positive constant $e^c$ on the right. 
+$$
+|x| = e^{r \, t}e^c \qquad \quad \Longleftrightarrow x = e^c e^{r \, t}  \quad {\rm or} \quad x = \bigl (- e^c \bigr) e^{r \, t}.
+$$
+We can see 'bare hands' that $x \equiv 0\ {}$ is also a solution of the ODE. 
+
+We can capture all of these possibilities by replacing $e^c$ with a new arbitrary constant $C$ that can be positive, negative, or zero.
+
+The resulting family of explicit solutions is the by now familiar
+$$
+x(t) = C \, e^{r \, t}.
+$$
+
+---
+## A non-autonomous example
+
+$$
+x' = f(t, x) = x^2 \sin t
+$$
+is separable, with factorization $f(t, x) = g(t) h(x)$ for
+$$
+g(t) = \sin t \qquad {\rm and} \qquad h(x) = x^2.
+$$
+$G(t) = -\cos t$ is an anti-derivative of $g$, and 
+
+$m(x) = - x^{-1}$ is an anti-derivative of $\frac 1 {h(x)} = x^{-2}$.
+
+The implicit solution is
+$$
+- x^{-1} = m(x) = G(t) + c = c - \cos t,
+$$
+with explicit solution
+$$
+x(t) = \frac 1 {\cos t - c} \qquad {\rm for} \qquad  t \neq \arccos c.
+$$
+
+---
+
+## What's really going on here?
+
+There are a few different issues to address:
+
+Can we really multiply by $dt$?
+
+When we integrate one side of the equation with respect to the dependent variable, and integrate the other side with respect to the independent variable, why should those integrals be equal?
+
+Why do we need a constant of integration?
+
+Why do we only add a constant of integration to one side of the equation?
+
+What happens if $h(x) = 0$ for some value(s) of $x$?
+
+---
+
+***Reminder:*** Our dependent variable $x$ is really a function of the independent variable $t$. 
+
+If we explicitly show the dependence of $x$ on $t$ in our ODE, we have
+$$
+\frac {dx}{dt}(t) = x'(t) = f(t, x(t)) = g(t) h(x(t)).
+$$ 
+
+Let's assume for now that $h(x)$ never equals zero. 
+
+Dividing both sides of this equation by $h(x(t))$ gives
+$$
+\frac 1 {h(x(t))} \frac {dx}{dt}(t) = g(t).
+$$ 
+The left hand side is the product of a function of $x(t)$ and the derivative of $x$ with respect to $t$. This should bring the Chain Rule to mind.
+
+---
+
+If $m: \R \to \R$ is an antiderivative of the reciprocal of $h$, then 
+$$
+ \frac {d\ }{dt}m(x(t)) =  m'(x(t)) \frac {d x}{dt}(t) = \frac 1 {h(x(t))} \frac {dx}{dt}(t).
+$$
+If $G: \R \to \R$ is an antiderivative of $g$, then 
+$$
+ \frac {d\ }{dt} (m(x(t)) - G(t)) =  \frac {d\ }{dt}m(x(t)) -  \frac {dG}{dt}(t) =  \frac 1 {h(x(t))} \frac {dx}{dt}(t) - g(t).
+$$
+The right hand side equals zero for all $t$ if and only if the left hand side equals zero for all $t$.
+
+We want $m \circ x - G$ to be a constant function.
+
+Here $m \circ x$ denotes the *composition* of $m$ and $x$, i.e.
+$$
+(m \circ x)(t) = m(x(t)).
+$$
+
+---
+
+It doesn't matter which constant function $\ m \circ x - G\ {}$ equals!  
+
+That arbitrary constant is the lone "constant of integration" appearing in our "just do it" formulation.
+
+To solve IVPs, we need families of solutions, not just one solution. 
+
+***Caution!***
+
+That arbitrary constant must be introduced at this stage
+$$
+m \circ x - G = c. 
+$$ 
+If $m$ is invertible, then we can find the explicit solution
+$$
+x = m^{-1} \circ (G + c), \qquad {\rm i.e.} \qquad x(t) = m^{-1}(G(t) + c).
+$$
+
+The constant should ***not*** added to $m^{-1} \circ G$.
+
+---
+
+## In case you were wondering about the factorization
+
+$$
+f(t, x) = g(t) h(x) \qquad \quad \Longleftrightarrow \qquad \quad f(t, x) = (s g(t)) \Bigl (\frac {h(x)} s \Bigr )
+$$
+for any nonzero constant $s$, so the factorization of $f$ is ***not*** unique. But...
+
+$$
+\int \frac {dx}{\Bigl (\frac {h(x)} s \Bigr )} =  \int \frac {s\, dx} {h(x)} = s \int \frac {dx} {h(x)}
+$$
+and 
+$$
+\int s \, g(t) dt + c = s \Biggl (\int g(t) dt + \frac c s \Biggr ).
+$$
+The constant of integration is arbitrary, so the implicit equation for the new factorization is just a nonzero rescaling of the old one, and has the same solutions.
+
+---
+
+## Dividing by zero
+
+There's no problem with $\ h(x) = 0\ {}$ in $\ x' = g(t) h(x)$, but what about $\ \int \frac {dx}{h(x)}\ {}$?
+
+### Reminder: Improper integrals.  
+
+If $h(x) = 0$ for some values of $x$, there might (or might not) be functions $m$ such that
+$$
+m'(x) = \frac 1 {h(x)}
+$$
+whenever $h(x) \neq 0$, and
+$$
+\lim_{x \to x_*} h(x) \, m'(x) = 1
+$$
+at zeroes $x_*$ of $h$.
+
+---
+
+### Example: 
+Consider 
+$$
+x' = 2 \, t \,x^p 
+$$
+for $0 < p < 1$ and $x \geq 0$.
+
+$g(t) = 2 \, t\ {}$ has an antiderivative $\ G(t) = t^2$.
+
+$$
+m(x) = \frac {x^{1 - p}}{1 - p}
+$$ 
+satisfies
+$$
+h(x) m'(x) = x^p \, x^{-p} = 1
+$$
+for all $x \geq 0$.
+
+---
+
+Our implicit solution is
+$$
+\frac {x^{1 - p}}{1 - p} = t^2 + c.
+$$
+Solving for $x$ gives the explicit solution
+$$
+x(t) = \Bigl ((1 - p) \Bigl (t^2 + c \Bigr )\Bigr )^{\frac 1 {1 - p}} .
+$$
+
+If, say, $p = \frac 1 2$, then 
+$$
+x(t) = \Bigl (\frac 1 2 \Bigl (t^2 + c \Bigr ) \Bigr )^2
+$$
+and the associated IVP has solution
+$$
+x(t) = \Biggl (\frac {t^2} 2 + \sqrt{x_0} \Biggr )^2.
+$$
+

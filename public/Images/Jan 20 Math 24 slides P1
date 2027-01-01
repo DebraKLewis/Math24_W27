@@ -1,0 +1,80 @@
+---
+marp: true
+
+---
+
+## Recap from last Friday: exponential growth with seasonal harvesting
+
+We first found one solution of the linear, nonhomogeneous ODE
+$$
+x' - r \, x =  - h (1 + \cos (2 \, \pi \, t)),
+$$
+for positive constants $r$ and $h$, using the template
+$$
+x(t) = a \,\cos (2 \, \pi \, t) + b (- 2 \, \pi \sin (2 \, \pi \, t)) + c.
+$$
+
+Why those terms? We have a constant and a multiple of $\cos (2 \, \pi \, t)$ on the RHS of the ODE, so we'll include them.
+- The derivative of a constant function is zero.
+- The derivative of $\cos (2 \, \pi \, t)$ is $\ - 2 \, \pi \sin (2 \, \pi \, t)$.
+
+---
+
+We set
+$$
+x'- r \, x =  - b (4 \pi^2 + r^2 )\cos (2 \, \pi \, t) - 2 \pi (a - b \, r) \sin (2 \, \pi \, t) - c \, r
+$$
+equal to 
+$$- h (1 + \cos (2 \, \pi \, t)) = - h - h \cos (2 \, \pi \, t),$$
+matched coefficients, and then solved for $a, b$, and $c$, obtaining the unique solutions 
+$$
+\begin{aligned}
+b  &= \frac h {4 \pi^2 + r^2} \\
+a  &= b \, r \\
+c &=  \frac h {r}.
+\end{aligned}
+$$
+
+Substituting these values into our template gives a solution
+$$
+x(t) = \frac h {4 \pi^2 + r^2} (r \cos (2 \, \pi \, t) - 2 \, \pi \sin (2 \, \pi \, t)) + \frac h {r}
+$$
+of the periodic harvesting problem.
+
+---
+
+Is this the only solution of the ODE? 
+
+***No!***
+
+If $h$ were zero, we'd get back our homogeneous linear exponential growth model 
+$$x' - r \, x = 0.$$
+
+Any multiple of $e^{r \, t}$ satisfies that homogeneous ODE.
+
+Since 
+$$u + 0 = u$$ 
+for any $u$, we can add a multiple of $e^{r \, t}$ to our template and still have a solution of the non-homogenous ODE.
+
+That flexibility allows us to solve the associated IVP for any choice of $x(0) = x_0$.
+
+---
+
+Add $\ d \,e^{r \, t}$ to our template for $x$.
+$$
+x(t) = a \,\cos (2 \, \pi \, t) + b (- 2 \, \pi \sin (2 \, \pi \, t)) + c + d \,e^{r \, t}.
+$$
+
+Now set $t = 0$. 
+$$
+\begin{aligned}
+x(0) &= a \,\cos (2 \, \pi \times 0) + b (- 2 \, \pi \sin (2 \, \pi \times 0)) + c + d \,e^{r \times 0} \\
+& = a + c + d.
+\end{aligned}
+$$
+
+Solving for $d$ gives
+$$
+d = x_0 - a - c,
+$$ 
+using the values of $a$ and $c$ we just derived, gives us a unique solution to the IVP.
